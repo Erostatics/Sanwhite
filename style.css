@@ -1,0 +1,54 @@
+:root {
+    --primary-red: #c0392b;
+    --basil-green: #27ae60;
+    --wood-brown: #3e2723;
+    --bg-light: #fdfaf6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background: var(--bg-light); color: #333; }
+
+/* Navigation */
+nav { display: flex; justify-content: space-between; padding: 20px 10%; background: white; border-bottom: 3px solid var(--basil-green); position: sticky; top: 0; z-index: 100; }
+.logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: bold; }
+.logo span { color: var(--primary-red); }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { text-decoration: none; color: #333; font-weight: 600; transition: 0.3s; }
+nav ul li a:hover { color: var(--primary-red); }
+
+/* Hero */
+.hero {
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2000&auto=format&fit=crop');
+    background-size: cover; background-position: center;
+    display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center;
+}
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; margin-bottom: 10px; }
+.btn { padding: 12px 30px; background: var(--primary-red); color: white; text-decoration: none; border-radius: 30px; font-weight: bold; transition: 0.3s; }
+.btn:hover { background: var(--basil-green); transform: scale(1.05); }
+
+/* Menü-Karten */
+.menu-section { padding: 80px 10%; }
+h2 { text-align: center; font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 50px; position: relative; }
+h2::after { content: ''; display: block; width: 60px; height: 4px; background: var(--basil-green); margin: 10px auto; }
+
+.menu-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+.menu-category { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+.menu-category h3 { color: var(--wood-brown); border-bottom: 2px solid var(--bg-light); margin-bottom: 20px; padding-bottom: 10px; }
+.item-list { list-style: none; }
+.item-list li { display: flex; justify-content: space-between; margin-bottom: 15px; border-bottom: 1px dotted #ddd; padding-bottom: 5px; }
+.price { font-weight: 600; color: var(--primary-red); }
+
+/* Team-Design ohne Bilder */
+.team-section { padding: 80px 10%; background: #fff; }
+.team-grid { display: flex; justify-content: center; gap: 50px; flex-wrap: wrap; }
+.team-member { text-align: center; width: 220px; }
+.avatar-circle { 
+    width: 100px; height: 100px; background: var(--wood-brown); color: white; 
+    border-radius: 50%; display: flex; justify-content: center; align-items: center; 
+    margin: 0 auto 20px; font-size: 1.5rem; font-weight: bold; border: 4px solid var(--basil-green);
+}
+.role { color: var(--basil-green); font-weight: bold; font-size: 0.9rem; text-transform: uppercase; }
+
+footer { background: var(--wood-brown); color: white; text-align: center; padding: 40px; margin-top: 50px; }
